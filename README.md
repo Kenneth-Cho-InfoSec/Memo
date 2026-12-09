@@ -1,5 +1,7 @@
 # Arcturus Memo
 
+<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="128" alt="Arcturus Memo icon">
+
 Arcturus Memo is a local-first Android note-taking app built with Kotlin and Jetpack Compose. It supports fast capture, rich note organization, reminders, attachments, and an integrated A64 Studio assembly workspace - all stored on-device.
 
 ## Highlights
